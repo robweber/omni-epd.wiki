@@ -5,24 +5,31 @@ Below is a list of devices that have additional INI options and what they are:
 ```
 [inky.impression]
 saturation=.5  # saturation of palette - higher value results in a more saturated image
+border=clean  # sets a border around the display, valid colors are black, white, green, blue, red, yellow, orange, or clean (no color)
 
 [inky.phat_black]
 palette_filter=[[R,G,B],[R,G,B]]  # colors to filter from image prior to writing to display, max colors is 2
+border=white  # sets a border around the display, valid colors are black, or white
 
 [inky.phat_red]
 palette_filter=[[R,G,B],[R,G,B]]  # colors to filter from image prior to writing to display, max colors is 2 or 3 depending on color mode used
+border=white  # sets a border around the display, valid colors are black, white, or red
 
 [inky.phat_yellow]
 palette_filter=[[R,G,B],[R,G,B]]  # colors to filter from image prior to writing to display, max colors is 2 or 3 depending on color mode used
+border=white  # sets a border around the display, valid colors are black, white, or  yellow
 
 [inky.what_black]
 palette_filter=[[R,G,B],[R,G,B]]  # colors to filter from image prior to writing to display, max colors is 2
+border=white  # sets a border around the display, valid colors are black, or white
 
 [inky.what_red]
 palette_filter=[[R,G,B],[R,G,B]]  # colors to filter from image prior to writing to display, max colors is 2 or 3 depending on color mode used
+border=white  # sets a border around the display, valid colors are black, white, or red
 
 [inky.what_yellow]
 palette_filter=[[R,G,B],[R,G,B]]  # colors to filter from image prior to writing to display, max colors is 2 or 3 depending on color mode used
+border=white  # sets a border around the display, valid colors are black, white, or  yellow
 
 [omni_epd.mock]
 palette_filter=[[R,G,B],[R,G,B]]  # colors to filter from image when in palette mode, max is 256
