@@ -35,4 +35,6 @@ border=white  # sets a border around the display, valid colors are black, white,
 palette_filter=[[R,G,B],[R,G,B]]  # colors to filter from image when in palette mode, max is 256
 file=mock_output.png  # path to the file where the image will be written when calling display() on the mock object
 write_file=True  # True/False value on if image file should be written when calling display()
+width=400  # width of the image written to disk
+height=200  # height of the image written to disk
 ```
